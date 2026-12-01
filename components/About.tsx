@@ -30,7 +30,7 @@ export default function About() {
         </div>
 
         <div className="grid md:grid-cols-2 gap-10 lg:gap-12 items-start">
-          <div className="flex justify-center md:justify-start">
+          <div className="flex justify-center md:justify-start min-w-0">
             <div className="bg-white p-4 rounded-xl shadow-lg w-full max-w-[520px]">
               <Image
                 src="/remy.jpg"
@@ -42,10 +42,12 @@ export default function About() {
             </div>
           </div>
 
-          <div className="text-gray-800">
-            <h2 className="text-4xl font-semibold mb-8">{t("about.roleTitle")}</h2>
+          <div className="text-gray-800 min-w-0">
+            <h2 className="text-[1.45rem] leading-tight md:text-[1.7rem] lg:text-4xl font-semibold mb-8">
+              {t("about.roleTitle")}
+            </h2>
 
-            <div className="grid sm:grid-cols-2 gap-y-6 gap-x-10 text-lg">
+            <div className="grid sm:grid-cols-2 gap-y-6 gap-x-10 text-lg min-w-0">
               <p>
                 <span className="font-bold">{t("about.birthday")}</span> 12 July 1983
               </p>
@@ -65,11 +67,11 @@ export default function About() {
                   +49 15208520081
                 </a>
               </p>
-              <p>
+              <p className="min-w-0">
                 <span className="font-bold">{t("about.email")}</span>{" "}
                 <a
                   href="mailto:remybatem@gmail.com"
-                  className="hover:text-violet-600 transition"
+                  className="hover:text-violet-600 transition break-words"
                 >
                   remybatem@gmail.com
                 </a>

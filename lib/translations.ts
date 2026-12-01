@@ -6,12 +6,12 @@ const dict = {
       home: {
         title: "Remy Bate Mbu | Web & Application Developer in Germany",
         description:
-          "Freelance web and application developer in Germany. Portfolio sites, business websites, and web apps with Astro, React, Next.js, TypeScript, and Tailwind CSS.",
+          "Freelance web and application developer in Mülheim an der Ruhr, Germany. Modern websites, full-stack applications, e-commerce platforms, and games.",
       },
       about: {
         title: "About Remy Bate Mbu | Application Developer",
         description:
-          "About Remy Bate Mbu, an IT specialist in application development from Mülheim an der Ruhr, Germany. Skills in React, Astro, WordPress, WooCommerce, and more.",
+          "About Remy Bate Mbu, an application developer in Mülheim an der Ruhr. Frontend, backend, databases, WordPress, cloud deployment, and game development.",
       },
       projects: {
         title: "Web Development Projects | RemyDev Portfolio",
@@ -57,9 +57,13 @@ const dict = {
       title: "Web & Application Developer",
       role: "Freelance Web Developer",
       line1:
-        "I build websites and web applications for small businesses, freelancers, and personal projects.",
-      line2:
-        "I work mainly with Astro, Next.js, React, TypeScript, Tailwind CSS, WordPress, and WooCommerce.",
+        "I build modern, responsive websites, full-stack web applications, e-commerce platforms and game applications for businesses, freelancers and personal projects.",
+      skills:
+        "My technical skills include Astro, Next.js, React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Node.js, PHP, Python, Prisma, MySQL, REST APIs, WordPress and WooCommerce.",
+      tools:
+        "I also work with Git, GitHub, Microsoft Azure, Vercel, VS Code, Godot Engine and AI-assisted development tools, including ChatGPT, Claude AI, Cursor AI and GitHub Copilot.",
+      approach:
+        "My development approach incorporates Agile software development, Scrum, prompt engineering and workflow automation.",
       location: "Based in Mülheim an der Ruhr, Germany",
       viewProjects: "View Projects",
       contactMe: "Contact Me",
@@ -123,17 +127,20 @@ const dict = {
       photoAlt: "Portrait photo of Remy Bate Mbu, web application developer",
       skillsHeading: "Technical Skills",
       skillsIntro:
-        "Technologies I use regularly in client work and personal projects.",
+        "Technologies, tools and development methodologies I use in client work and personal projects.",
       skillsCategories: {
         frontend: "Frontend",
         backend: "Backend",
         cms: "CMS & E-Commerce",
         database: "Database",
-        tools: "Tools & Deployment",
+        tools: "Tools, Cloud & Deployment",
+        methodologies: "Development Methodologies & Project Management",
         ai: "AI & Automation",
         gamedev: "Game Development",
       } as const,
       skillsItems: {
+        agile: "Agile Development",
+        scrum: "Scrum",
         openai: "OpenAI / ChatGPT",
         claude: "Claude AI",
         cursor: "Cursor AI",
@@ -360,12 +367,12 @@ const dict = {
       home: {
         title: "Remy Bate Mbu | Web- & Anwendungsentwickler in Deutschland",
         description:
-          "Freelance Web- und Anwendungsentwickler in Deutschland. Portfolio-Websites, Business-Seiten und Web-Apps mit Astro, React, Next.js, TypeScript und Tailwind CSS.",
+          "Freelance Web- und Anwendungsentwickler in Mülheim an der Ruhr. Moderne Websites, Full-Stack-Anwendungen, E-Commerce-Plattformen und Spiele.",
       },
       about: {
         title: "Über Remy Bate Mbu | Anwendungsentwickler",
         description:
-          "Über Remy Bate Mbu, Fachinformatiker für Anwendungsentwicklung aus Mülheim an der Ruhr. Skills in React, Astro, WordPress, WooCommerce und mehr.",
+          "Über Remy Bate Mbu, Fachinformatiker für Anwendungsentwicklung aus Mülheim an der Ruhr. Frontend, Backend, Datenbanken, WordPress, Cloud-Bereitstellung und Spieleentwicklung.",
       },
       projects: {
         title: "Webentwicklungs-Projekte | RemyDev Portfolio",
@@ -411,9 +418,13 @@ const dict = {
       title: "Web- & Anwendungsentwickler",
       role: "Freelance Webentwickler",
       line1:
-        "Ich entwickle Websites und Webanwendungen für kleine Unternehmen, Freelancer und persönliche Projekte.",
-      line2:
-        "Hauptsächlich arbeite ich mit Astro, Next.js, React, TypeScript, Tailwind CSS, WordPress und WooCommerce.",
+        "Ich entwickle moderne, responsive Websites, Full-Stack-Webanwendungen, E-Commerce-Plattformen und Spieleanwendungen für Unternehmen, Selbstständige und persönliche Projekte.",
+      skills:
+        "Meine technischen Kenntnisse umfassen Astro, Next.js, React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Node.js, PHP, Python, Prisma, MySQL, REST-APIs, WordPress und WooCommerce.",
+      tools:
+        "Darüber hinaus arbeite ich mit Git, GitHub, Microsoft Azure, Vercel, VS Code, Godot Engine und KI-gestützten Entwicklungswerkzeugen wie ChatGPT, Claude AI, Cursor AI und GitHub Copilot.",
+      approach:
+        "Mein Entwicklungsansatz umfasst agile Softwareentwicklung, Scrum, Prompt Engineering und Workflow-Automatisierung.",
       location: "Standort: Mülheim an der Ruhr, Deutschland",
       viewProjects: "Projekte ansehen",
       contactMe: "Kontakt aufnehmen",
@@ -477,17 +488,20 @@ const dict = {
       photoAlt: "Porträtfoto von Remy Bate Mbu, Webanwendungsentwickler",
       skillsHeading: "Technische Fähigkeiten",
       skillsIntro:
-        "Technologien, die ich regelmäßig in Kundenprojekten und eigenen Arbeiten nutze.",
+        "Technologien, Werkzeuge und Entwicklungsmethoden, die ich in Kundenprojekten und persönlichen Projekten einsetze.",
       skillsCategories: {
         frontend: "Frontend",
         backend: "Backend",
         cms: "CMS & E-Commerce",
         database: "Datenbank",
-        tools: "Tools & Deployment",
+        tools: "Werkzeuge, Cloud & Bereitstellung",
+        methodologies: "Entwicklungsmethoden & Projektmanagement",
         ai: "KI & Automatisierung",
         gamedev: "Spieleentwicklung",
       } as const,
       skillsItems: {
+        agile: "Agile Softwareentwicklung",
+        scrum: "Scrum",
         openai: "OpenAI / ChatGPT",
         claude: "Claude AI",
         cursor: "Cursor AI",

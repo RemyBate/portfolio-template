@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 const navItems = [
@@ -19,6 +19,17 @@ export default function Navbar() {
   const { locale, setLocale, t } = useLanguage();
 
   const closeMenu = () => setMenuOpen(false);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setMenuOpen(false);
+    };
+
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [menuOpen]);
 
   const isActive = (href: string) => {
     const current =
@@ -44,7 +55,7 @@ export default function Navbar() {
         onClick={() => setLocale("en")}
         title={t("nav.langTitleEn")}
         aria-pressed={locale === "en"}
-        className={`flex-1 md:flex-initial px-2.5 py-2 min-w-[2.5rem] text-sm font-semibold transition ${
+        className={`flex-1 lg:flex-initial px-2.5 py-2 min-w-[2.5rem] text-sm font-semibold transition ${
           locale === "en"
             ? "bg-violet-600 text-white"
             : "bg-white text-gray-700 hover:bg-gray-50"
@@ -57,7 +68,7 @@ export default function Navbar() {
         onClick={() => setLocale("de")}
         title={t("nav.langTitleDe")}
         aria-pressed={locale === "de"}
-        className={`flex-1 md:flex-initial px-2.5 py-2 min-w-[2.5rem] text-sm font-semibold transition border-l border-gray-200 ${
+        className={`flex-1 lg:flex-initial px-2.5 py-2 min-w-[2.5rem] text-sm font-semibold transition border-l border-gray-200 ${
           locale === "de"
             ? "bg-violet-600 text-white"
             : "bg-white text-gray-700 hover:bg-gray-50"
@@ -82,7 +93,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Menu */}
-          <nav className="hidden md:flex items-center gap-6" aria-label="Main navigation">
+          <nav className="hidden lg:flex items-center gap-6" aria-label="Main navigation">
             {navItems.map((item) => {
               const active = isActive(item.href);
               return (
@@ -115,8 +126,10 @@ export default function Navbar() {
           <button
             type="button"
             aria-label={t("nav.toggleMenu")}
+            aria-expanded={menuOpen}
+            aria-controls="mobile-navigation"
             onClick={() => setMenuOpen(!menuOpen)}
-            className="md:hidden flex flex-col justify-center items-center w-11 h-11 rounded-lg border border-gray-300 bg-white shadow-sm"
+            className="lg:hidden flex flex-col justify-center items-center w-11 h-11 rounded-lg border border-gray-300 bg-white shadow-sm"
           >
             <span
               className={`block w-5 h-0.5 bg-gray-800 transition-all duration-300 ${
@@ -138,7 +151,7 @@ export default function Navbar() {
 
         {/* Mobile Dropdown Menu */}
         {menuOpen && (
-          <div className="md:hidden pb-4">
+          <div id="mobile-navigation" className="lg:hidden pb-4">
             <nav
               className="flex flex-col gap-1 bg-white rounded-xl border border-gray-200 shadow-md p-4"
               aria-label="Main navigation"
