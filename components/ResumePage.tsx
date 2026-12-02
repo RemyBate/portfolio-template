@@ -9,7 +9,16 @@ const CONTACT_EMAIL = "remybatem@gmail.com";
 const CONTACT_PHONE = "+49 152 08520081";
 const CONTACT_PHONE_HREF = "+4915208520081";
 
-const SKILL_GROUPS = ["languages", "web", "data", "commerce", "games", "tools"] as const;
+const SKILL_GROUPS = [
+  "languages",
+  "web",
+  "data",
+  "commerce",
+  "games",
+  "tools",
+  "methodologies",
+  "ai",
+] as const;
 
 const buttonClass =
   "inline-flex items-center justify-center bg-violet-600 hover:bg-violet-700 text-white px-6 py-3 rounded-lg font-semibold transition text-center";

@@ -254,27 +254,36 @@ const dict = {
       skills: {
         languages: {
           label: "Languages",
-          value: "JavaScript, TypeScript, PHP, HTML, CSS, SQL",
+          value: "JavaScript, TypeScript, PHP, Python, HTML, CSS, SQL",
         },
         web: {
-          label: "Web development",
-          value: "React, Next.js, Astro, Tailwind CSS",
+          label: "Web Development",
+          value: "React, Next.js, Astro, Tailwind CSS, Node.js, REST APIs",
         },
         data: {
-          label: "Databases and data access",
+          label: "Databases and Data Access",
           value: "MySQL, Prisma",
         },
         commerce: {
-          label: "Websites and e-commerce",
+          label: "Websites and E-Commerce",
           value: "WordPress, WooCommerce",
         },
         games: {
-          label: "Game development",
-          value: "Godot",
+          label: "Game Development",
+          value: "Godot Engine",
         },
         tools: {
-          label: "Development tools",
-          value: "Git, GitHub, Vercel",
+          label: "Development Tools, Cloud & Deployment",
+          value: "Git, GitHub, VS Code, Microsoft Azure, Vercel",
+        },
+        methodologies: {
+          label: "Development Methodologies & Project Management",
+          value: "Agile Development, Scrum",
+        },
+        ai: {
+          label: "AI & Automation",
+          value:
+            "OpenAI / ChatGPT, Claude AI, Cursor AI, GitHub Copilot, Prompt Engineering, AI-assisted coding, Workflow Automation, AI Content Helpers",
         },
       },
       togetherHeading: "Let’s work together",
@@ -622,11 +631,11 @@ const dict = {
       skills: {
         languages: {
           label: "Sprachen",
-          value: "JavaScript, TypeScript, PHP, HTML, CSS, SQL",
+          value: "JavaScript, TypeScript, PHP, Python, HTML, CSS, SQL",
         },
         web: {
           label: "Webentwicklung",
-          value: "React, Next.js, Astro, Tailwind CSS",
+          value: "React, Next.js, Astro, Tailwind CSS, Node.js, REST-APIs",
         },
         data: {
           label: "Datenbanken und Datenzugriff",
@@ -638,11 +647,20 @@ const dict = {
         },
         games: {
           label: "Spieleentwicklung",
-          value: "Godot",
+          value: "Godot Engine",
         },
         tools: {
-          label: "Entwicklungswerkzeuge",
-          value: "Git, GitHub, Vercel",
+          label: "Entwicklungswerkzeuge, Cloud & Bereitstellung",
+          value: "Git, GitHub, VS Code, Microsoft Azure, Vercel",
+        },
+        methodologies: {
+          label: "Entwicklungsmethoden & Projektmanagement",
+          value: "Agile Softwareentwicklung, Scrum",
+        },
+        ai: {
+          label: "KI & Automatisierung",
+          value:
+            "OpenAI / ChatGPT, Claude AI, Cursor AI, GitHub Copilot, Prompt Engineering, KI-unterstütztes Programmieren, Workflow-Automatisierung, KI-Hilfen für Inhalte",
         },
       },
       togetherHeading: "Lassen Sie uns zusammenarbeiten",
