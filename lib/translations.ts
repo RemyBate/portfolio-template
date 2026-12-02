@@ -195,6 +195,12 @@ const dict = {
         "A selection of websites and web apps I have built for clients and personal use.",
       viewProject: "View Project",
       items: {
+        trimnexa: {
+          title: "Trimnexa",
+          description:
+            "A multi-vendor e-commerce marketplace designed to connect sellers and buyers across Africa. The platform features seller registration, product discovery, category navigation and marketplace management, with a focus on scalability, accessibility and digital commerce.",
+          imageAlt: "Trimnexa bilingual multi-vendor e-commerce marketplace homepage",
+        },
         nexorare: {
           title: "Nexorare",
           description:
@@ -557,6 +563,12 @@ const dict = {
         "Eine Auswahl an Websites und Web-Apps, die ich für Kunden und eigene Projekte umgesetzt habe.",
       viewProject: "Projekt ansehen",
       items: {
+        trimnexa: {
+          title: "Trimnexa",
+          description:
+            "Ein Multi-Vendor-E-Commerce-Marktplatz mit dem Ziel, Händler und Käufer in ganz Afrika miteinander zu verbinden. Die Plattform bietet Händlerregistrierung, Produktsuche, Kategorienavigation und Marktplatzverwaltung mit Fokus auf Skalierbarkeit, Benutzerfreundlichkeit und digitalen Handel.",
+          imageAlt: "Startseite des zweisprachigen Multi-Vendor-E-Commerce-Marktplatzes Trimnexa",
+        },
         nexorare: {
           title: "Nexorare",
           description:

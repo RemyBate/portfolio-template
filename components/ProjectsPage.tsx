@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 type ProjectPageId =
+  | "trimnexa"
   | "nexorare"
   | "ecoplate"
   | "dingado"
@@ -17,6 +18,12 @@ const projects: Array<{
   link: string;
   tech: string[];
 }> = [
+  {
+    id: "trimnexa",
+    image: "/projects/trimnexa.webp",
+    link: "https://trimnexa.com/",
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Prisma", "MySQL"],
+  },
   {
     id: "nexorare",
     image: "/projects/nexorare.webp",
